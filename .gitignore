@@ -221,3 +221,28 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Python artifacts
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+
+# Credentials and local configuration
+.env
+.env.*
+.databrickscfg
+.databricks/
+
+# Raw datasets
+data/
+*.csv
+*.zip
+*.parquet
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Operating system files
+.DS_Store
+Thumbs.db
